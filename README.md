@@ -96,20 +96,9 @@ To continuously learn, experiment, and create meaningful technology projects whi
 </table>
 
 
----
-
-<h2 align="center">📈 GitHub Statistics</h2>
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hamsa-R89&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamsa-R89&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" />
-
+  <img src="./cards/github-stats.svg" width="95%" alt="Animated GitHub Statistics"/>
 </div>
 
-<div align="center">
-
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hamsa-R89&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
-
-</div>
