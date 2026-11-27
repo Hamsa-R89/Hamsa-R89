@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./cards/hero.svg" width="100%" alt="Hamsa Portfolio Banner"/>
+</div>
+
 # Hi, I'm Hamsa R. 👋
 
 Computer Science and Engineering Student | 2024–2028
