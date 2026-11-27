@@ -98,7 +98,38 @@ To continuously learn, experiment, and create meaningful technology projects whi
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
-<div align="center">
-  <img src="./cards/github-stats.svg" width="95%" alt="Animated GitHub Statistics"/>
-</div>
+<p align="center">
+  <img src="./cards/overview.dark.svg" width="100%" alt="GitHub Overview"/>
+</p>
 
+<h3 align="center">⚡ CONTRIBUTION MOMENTUM</h3>
+
+<p align="center">
+  <img src="./cards/momentum.dark.svg" width="100%" alt="Contribution Momentum"/>
+</p>
+
+<h3 align="center">🔥 CONTRIBUTION ACTIVITY</h3>
+
+<p align="center">
+  <img src="./cards/contributions.dark.svg" width="100%" alt="Contribution Streaks and Calendar"/>
+</p>
+
+<h3 align="center">📈 CONTRIBUTION HISTORY</h3>
+
+<p align="center">
+  <img src="./cards/lifetime.dark.svg" width="100%" alt="Lifetime Contributions"/>
+</p>
+
+<p align="center">
+  <img src="./cards/composition.dark.svg" width="100%" alt="Contribution Composition"/>
+</p>
+
+<p align="center">
+  <img src="./cards/rhythm.dark.svg" width="100%" alt="Activity Rhythm"/>
+</p>
+
+<h3 align="center">🚀 REPOSITORY ACTIVITY</h3>
+
+<p align="center">
+  <img src="./cards/repositories.dark.svg" width="100%" alt="Repository Rankings"/>
+</p>
