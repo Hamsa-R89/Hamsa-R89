@@ -1,33 +1,31 @@
 
-name: GitHub Animated Statistics
+name: GitHub Profile Dashboard
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 0 * * *'
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/github-stats.yml'
-  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  generate-stats:
+  cards:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
-      - name: Generate animated GitHub statistics
-        uses: cicirello/user-statistician@v1
+      - name: Generate profile dashboard
+        uses: seijikohara/profile-cards-action@v1
         with:
-          image-file: cards/github-stats.svg
-          colors: dark-dimmed
-          custom-title: "HAMSA'S GITHUB ANALYTICS"
-          max-languages: 8
-          animated-language-chart: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: Hamsa-R89
+          cards: overview,momentum,contributions,lifetime,composition,rhythm,repositories
+          output-dir: cards
+          themes: dark
+          palette: blue
+          commit: true
