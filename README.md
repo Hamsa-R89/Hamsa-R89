@@ -111,22 +111,33 @@ To continuously learn, experiment, and create meaningful technology projects whi
 <h3 align="center">🔥 CONTRIBUTION ACTIVITY</h3>
 
 <p align="center">
-  <img src="./cards/contributions.dark.svg" width="100%" alt="Contribution Streaks and Calendar"/>
+  <img src="./cards/contributions.dark.svg" width="100%" alt="Contribution Activity"/>
 </p>
 
-<h3 align="center">📈 CONTRIBUTION HISTORY</h3>
+<h3 align="center">📈 LIFETIME CONTRIBUTIONS</h3>
 
 <p align="center">
   <img src="./cards/lifetime.dark.svg" width="100%" alt="Lifetime Contributions"/>
 </p>
 
+<h3 align="center">📊 CONTRIBUTION COMPOSITION</h3>
+
 <p align="center">
   <img src="./cards/composition.dark.svg" width="100%" alt="Contribution Composition"/>
 </p>
 
+<h3 align="center">🌙 ACTIVITY RHYTHM</h3>
+
 <p align="center">
   <img src="./cards/rhythm.dark.svg" width="100%" alt="Activity Rhythm"/>
 </p>
+
+<h3 align="center">🚀 REPOSITORY ACTIVITY</h3>
+
+<p align="center">
+  <img src="./cards/repositories.dark.svg" width="100%" alt="Repository Activity"/>
+</p>
+
 
 <h3 align="center">🚀 REPOSITORY ACTIVITY</h3>
 
