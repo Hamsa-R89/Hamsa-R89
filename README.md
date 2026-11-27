@@ -139,13 +139,6 @@ To continuously learn, experiment, and create meaningful technology projects whi
 </p>
 
 
-<h3 align="center">🚀 REPOSITORY ACTIVITY</h3>
-
-<p align="center">
-  <img src="./cards/repositories.dark.svg" width="100%" alt="Repository Rankings"/>
-</p>
-
-
 <div align="center">
 
   <img src="https://komarev.com/ghpvc/?username=Hamsa-R89&label=PROFILE+VIEWS&color=007BFF&style=for-the-badge" alt="Profile Views"/>
