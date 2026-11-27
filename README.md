@@ -144,3 +144,37 @@ To continuously learn, experiment, and create meaningful technology projects whi
 <p align="center">
   <img src="./cards/repositories.dark.svg" width="100%" alt="Repository Rankings"/>
 </p>
+
+
+<div align="center">
+
+  <img src="https://komarev.com/ghpvc/?username=Hamsa-R89&label=PROFILE+VIEWS&color=007BFF&style=for-the-badge" alt="Profile Views"/>
+
+</div>
+
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/hamsa-raghu-8927s/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/Hamsa-R89">
+    <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+</div>
+
+
+<div align="center">
+
+  <h3>✨ Thanks for visiting my profile!</h3>
+
+  <p>
+    <i>Learning continuously. Building thoughtfully. Growing every day.</i>
+  </p>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07111F,50:003B73,100:007BFF&height=90&section=footer&text=LET'S%20BUILD%20SOMETHING%20GREAT&fontSize=18&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Closing banner"/>
+
+</div>
+
