@@ -49,3 +49,48 @@ To continuously learn, experiment, and create meaningful technology projects whi
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
+
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+<p align="center">A collection of projects exploring data, AI and practical problem-solving.</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>📊 DataLens AI</h3>
+<p>An intelligent CSV and Excel analysis platform for data cleaning, exploration, visualization and insights.</p>
+<p><b>Tech:</b> Python · Pandas · Streamlit</p>
+<a href="https://github.com/Hamsa-R89/DataLens-AI">View Repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🤖 Spark AI Chatbot</h3>
+<p>A rule-based chatbot with conversational and utility features, including calculations and study assistance.</p>
+<p><b>Tech:</b> Python</p>
+<a href="https://github.com/Hamsa-R89/Task-1-Hamsa-R">View Repository →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎯 AI Career Path Prediction</h3>
+<p>A machine-learning project that predicts career paths using a trained classification model.</p>
+<p><b>Tech:</b> Python · Pandas · Scikit-learn</p>
+<a href="https://github.com/Hamsa-R89/Task-2-Hamsa-R">View Repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>💡 Smart AI Recommendation Engine</h3>
+<p>A recommendation project using similarity and pattern-based techniques to suggest relevant items.</p>
+<p><b>Tech:</b> Python</p>
+<a href="https://github.com/Hamsa-R89/Task-3-Hamsa-R">View Repository →</a>
+
+</td>
+</tr>
+</table>
