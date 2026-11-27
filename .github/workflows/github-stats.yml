@@ -1,0 +1,33 @@
+
+name: GitHub Animated Statistics
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/github-stats.yml'
+  workflow_dispatch:
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate animated GitHub statistics
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: cards/github-stats.svg
+          colors: dark-dimmed
+          custom-title: "HAMSA'S GITHUB ANALYTICS"
+          max-languages: 8
+          animated-language-chart: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
